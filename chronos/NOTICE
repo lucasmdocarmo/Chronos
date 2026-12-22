@@ -1,0 +1,14 @@
+Chronos
+A Rust project derived from Agno (https://github.com/agno-agi/agno), version 3.3.5.
+
+Agno is Copyright 2025-2026 Agno Inc. and is licensed under the Apache License,
+Version 2.0. A copy of that license is in the file LICENSE. Chronos is distributed
+under the same license.
+
+What was changed: Chronos is a new implementation in Rust. It contains no Agno
+source files. It reproduces the paths, field names and event names of part of
+Agno's AgentOS HTTP API, and its agent, team, workflow, approval, schedule and
+goal concepts. The dashboard was written for Chronos.
+
+"Agno" and "AgentOS" are names of Agno Inc. They appear here only to say where
+Chronos comes from. Agno Inc. does not endorse Chronos and is not connected with it.
